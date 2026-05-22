@@ -1,0 +1,50 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+!**/.env.example
+start.local.ps1
+**/start.local.ps1
+*.pem
+
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.vite/
+
+# Runtime logs
+*.log
+*.err
+*.err.log
+
+# Local packaging, deploy bundles, and backups
+.deploy/
+.deploy_deps/
+release/
+*_backup_*/
+role-chat-server-package-*/
+*.zip
+*.tar
+*.tar.gz
+
+# Separate source snapshots kept outside this project
+paixue_source_full/
+paixue_source_full_zip_backup_*/
+
+# Large local reference documents
+*.docx
+*.pdf
+*.extracted.txt
+*_extracted.txt
+
+# Local Codex/custom assistant skills, not part of the app runtime
+skills/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,13 @@
+{
+  "name": "role-life-sim",
+  "version": "0.1.0",
+  "private": true,
+  "description": "角色人生模拟验证台",
+  "scripts": {
+    "start": "node role-chat-demo/server.js",
+    "check": "node --check role-chat-demo/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
